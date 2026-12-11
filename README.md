@@ -14,6 +14,13 @@ AI-powered document ingestion and validation with a review interface:
 5. **Expert disposition** for each failed or advisory item: confirmed, dismissed or escalated
 6. **Final decision** (approve, return to supplier, reject) with optional override, exported as an **audit JSON**
 
+
+
+
+https://github.com/user-attachments/assets/dc815e6d-6596-4d49-b92d-1a3c3b2abc84
+
+
+
 ## Design principles
 - Humans decide, the agent prepares
 - Every recommendation traceable to specific documents and checks
